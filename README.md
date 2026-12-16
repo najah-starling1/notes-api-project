@@ -101,3 +101,8 @@ curl -X POST localhost:5555/notes -H "Content-Type: application/json" \
   -H "Authorization: Bearer <token>" \
   -d '{"title": "Hello", "content": "My first note"}'
 ```
+## Testing with Postman
+
+1. POST /login with {"username": "alice", "password": "password123"} and copy the token.
+2. Add the header Authorization: Bearer <token> to every /notes request.
+3. Try GET /notes?page=1&per_page=5, then POST, PATCH and DELETE.
